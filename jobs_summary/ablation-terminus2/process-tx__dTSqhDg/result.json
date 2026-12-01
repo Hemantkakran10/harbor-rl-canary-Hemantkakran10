@@ -1,0 +1,199 @@
+{
+    "schema_version": 1,
+    "id": "14a1c9a4-f5ad-4699-8aa5-891c9d4d6ab1",
+    "task_name": "process-tx",
+    "trial_name": "process-tx__dTSqhDg",
+    "trial_uri": "file:///D:/Hemant%20kunal/Downloads/task/harbor-rl-canary-Hemantkakran10/jobs/ablation-terminus2/process-tx__dTSqhDg",
+    "task_id": {
+        "path": "tasks\\process-tx"
+    },
+    "source": null,
+    "task_checksum": "4aec540c9f8b1748f0dec66ab02f2c12681d955ea1a1241ebede55a99f60ab83",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks\\process-tx",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "process-tx__dTSqhDg",
+        "trials_dir": "jobs\\ablation-terminus2",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openrouter/openai/gpt-4o-mini",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": true,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "c14db2f8-9d40-4d50-88d1-3314e3fa86b2",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "openai/gpt-4o-mini",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 425859,
+        "n_cache_tokens": 414336,
+        "n_output_tokens": 11318,
+        "cost_usd": 0.039594449999999996,
+        "model_usage": {
+            "openai/gpt-4o-mini": {
+                "n_input_tokens": 425859,
+                "n_cache_tokens": 414336,
+                "n_output_tokens": 11318,
+                "cost_usd": 0.039594449999999996
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 51,
+            "api_request_times_msec": [
+                4365.3669357299805,
+                5752.395391464233,
+                3384.1230869293213,
+                4909.289836883545,
+                3941.5361881256104,
+                3645.427942276001,
+                3566.2930011749268,
+                3978.8529872894287,
+                3659.8753929138184,
+                3989.8970127105713,
+                3539.316177368164,
+                3739.2916679382324,
+                3684.9210262298584,
+                3447.3342895507812,
+                3633.6278915405273,
+                3815.6723976135254,
+                4603.3220291137695,
+                4462.4924659729,
+                3750.762939453125,
+                3672.863721847534,
+                3523.8659381866455,
+                4770.761966705322,
+                3571.857213973999,
+                4382.554054260254,
+                4866.532564163208,
+                4449.145317077637,
+                5487.889528274536,
+                5096.680402755737,
+                5452.740430831909,
+                5398.752689361572,
+                6838.881254196167,
+                5801.058769226074,
+                7049.782752990723,
+                6886.62314414978,
+                6776.993751525879,
+                4983.180522918701,
+                5943.82381439209,
+                6406.795263290405,
+                4622.946977615356,
+                4202.849388122559,
+                5918.875932693481,
+                9156.606674194336,
+                5040.410757064819,
+                3386.873483657837,
+                6881.55198097229,
+                4948.403835296631,
+                4368.773937225342,
+                6725.6975173950195,
+                4524.497509002686,
+                6979.3572425842285
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": {
+        "exception_type": "AgentTimeoutError",
+        "exception_message": "Agent execution timed out after 300.0 seconds",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\asyncio\\tasks.py\", line 488, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\agents\\terminus_2\\terminus_2.py\", line 1833, in run\n    await self._run_agent_loop(\n    ...<3 lines>...\n    )\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\agents\\terminus_2\\terminus_2.py\", line 1470, in _run_agent_loop\n    if not await self._session.is_session_alive():\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\agents\\terminus_2\\tmux_session.py\", line 596, in is_session_alive\n    result = await self.environment.exec(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n    )\n    ^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 1407, in exec\n    return await self._compose_exec(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<6 lines>...\n    )\n    ^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 1484, in _compose_exec\n    return await self._run_docker_compose_command(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<4 lines>...\n    )\n    ^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 801, in _run_docker_compose_command\n    result = await self._collect_buffered_output(\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<3 lines>...\n    )\n    ^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 831, in _collect_buffered_output\n    stdout_bytes, stderr_bytes = await process.communicate(input=stdin_data)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\asyncio\\subprocess.py\", line 201, in communicate\n    stdin, stdout, stderr = await tasks.gather(stdin, stdout, stderr)\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\asyncio\\subprocess.py\", line 181, in _read_stream\n    output = await stream.read()\n             ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\asyncio\\streams.py\", line 723, in read\n    block = await self.read(self._limit)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\asyncio\\streams.py\", line 730, in read\n    await self._wait_for_data('read')\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\asyncio\\streams.py\", line 539, in _wait_for_data\n    await self._waiter\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n    ...<6 lines>...\n    )\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\asyncio\\tasks.py\", line 487, in wait_for\n    async with timeouts.timeout(timeout):\n               ~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\asyncio\\timeouts.py\", line 114, in __aexit__\n    raise TimeoutError from exc_val\nTimeoutError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\trial\\single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n    ...<5 lines>...\n    )\n  File \"C:\\Users\\HEMANT KUNAL\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 793, in _run_agent_phase\n    raise AgentTimeoutError(\n        f\"Agent execution timed out after {timeout_sec} seconds\"\n    ) from exc\nharbor.trial.errors.AgentTimeoutError: Agent execution timed out after 300.0 seconds\n",
+        "occurred_at": "2026-12-01T17:54:35.687334Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": true,
+            "has_valid_reward": true
+        }
+    },
+    "started_at": "2026-12-01T17:48:58.993757Z",
+    "finished_at": "2026-12-01T17:54:45.908559Z",
+    "environment_setup": {
+        "started_at": "2026-12-01T17:48:59.014564Z",
+        "finished_at": "2026-12-01T17:49:10.030689Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-01T17:49:10.030730Z",
+        "finished_at": "2026-12-01T17:49:35.205829Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-01T17:49:35.206248Z",
+        "finished_at": "2026-12-01T17:54:35.493703Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-01T17:54:37.399839Z",
+        "finished_at": "2026-12-01T17:54:41.258073Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}

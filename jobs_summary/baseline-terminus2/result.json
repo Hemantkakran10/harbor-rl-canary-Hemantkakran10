@@ -1,0 +1,44 @@
+{
+    "schema_version": 1,
+    "id": "3392180b-90a8-41f0-b676-d6232a5a5ace",
+    "started_at": "2026-12-01T22:58:07.986651",
+    "updated_at": "2026-12-01T23:04:25.613241",
+    "finished_at": "2026-12-01T23:04:25.613241",
+    "n_total_trials": 3,
+    "stats": {
+        "n_completed_trials": 3,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "terminus-2__openai/gpt-4o-mini__adhoc": {
+                "n_trials": 3,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.5166666666666666
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.85": [
+                            "harbor-rl-canary-Hemantkakran10__NonEhwL"
+                        ],
+                        "0.35": [
+                            "harbor-rl-canary-Hemantkakran10__vtqPQfa",
+                            "harbor-rl-canary-Hemantkakran10__driYw8u"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 91569,
+        "n_cache_tokens": 82816,
+        "n_output_tokens": 7753,
+        "cost_usd": 0.01217595
+    }
+}

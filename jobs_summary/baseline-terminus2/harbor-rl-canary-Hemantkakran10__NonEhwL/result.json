@@ -1,0 +1,148 @@
+{
+    "schema_version": 1,
+    "id": "612bf0af-5459-4c15-9926-e27513f99291",
+    "task_name": "harbor-rl-canary-Hemantkakran10",
+    "trial_name": "harbor-rl-canary-Hemantkakran10__NonEhwL",
+    "trial_uri": "file:///D:/Hemant%20kunal/Downloads/task/harbor-rl-canary-Hemantkakran10/jobs/baseline-terminus2/harbor-rl-canary-Hemantkakran10__NonEhwL",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "25d948ae06a3f6d10cc5200acfb54d3ce72f1d526eb1ceb8dad4ba1e703b07c8",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "harbor-rl-canary-Hemantkakran10__NonEhwL",
+        "trials_dir": "jobs\\baseline-terminus2",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openrouter/openai/gpt-4o-mini",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "3392180b-90a8-41f0-b676-d6232a5a5ace",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "openai/gpt-4o-mini",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 25851,
+        "n_cache_tokens": 22912,
+        "n_output_tokens": 2131,
+        "cost_usd": 0.00343785,
+        "model_usage": {
+            "openai/gpt-4o-mini": {
+                "n_input_tokens": 25851,
+                "n_cache_tokens": 22912,
+                "n_output_tokens": 2131,
+                "cost_usd": 0.00343785
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 9,
+            "api_request_times_msec": [
+                7247.203588485718,
+                3559.847354888916,
+                9962.314367294312,
+                3916.8832302093506,
+                6428.450345993042,
+                3878.6072731018066,
+                4635.799169540405,
+                3369.46702003479,
+                3038.2113456726074
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.85
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-01T17:28:08.750433Z",
+    "finished_at": "2026-12-01T17:30:28.684958Z",
+    "environment_setup": {
+        "started_at": "2026-12-01T17:28:09.441089Z",
+        "finished_at": "2026-12-01T17:28:25.544493Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-01T17:28:25.544584Z",
+        "finished_at": "2026-12-01T17:29:05.768342Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-01T17:29:05.771094Z",
+        "finished_at": "2026-12-01T17:30:16.671800Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-01T17:30:18.751851Z",
+        "finished_at": "2026-12-01T17:30:22.635749Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}
